@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-10-21T02:03:21.342Z",
-    "level": "info",
-    "event": "LOGIN",
-    "message": "Logged into Bluesky.",
-    "postId": null,
-    "timezone": "UTC"
-  },
-  {
     "time": "2026-10-21T02:03:21.343Z",
     "level": "info",
     "event": "PUBLISH_START",
@@ -3993,6 +3985,14 @@
   },
   {
     "time": "2026-12-05T18:33:04.381Z",
+    "level": "info",
+    "event": "CHECK",
+    "message": "No posts are due.",
+    "postId": null,
+    "timezone": "UTC"
+  },
+  {
+    "time": "2026-12-06T00:32:04.958Z",
     "level": "info",
     "event": "CHECK",
     "message": "No posts are due.",
