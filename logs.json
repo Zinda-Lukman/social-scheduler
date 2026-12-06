@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-10-21T02:03:21.343Z",
-    "level": "info",
-    "event": "PUBLISH_START",
-    "message": "Publishing post 508de3e1-b918-4fbb-8583-8bff11daf1e6.",
-    "postId": "508de3e1-b918-4fbb-8583-8bff11daf1e6",
-    "timezone": "Africa/Nairobi"
-  },
-  {
     "time": "2026-10-21T02:03:22.829Z",
     "level": "info",
     "event": "PUBLISHED",
@@ -3993,6 +3985,14 @@
   },
   {
     "time": "2026-12-06T00:32:04.958Z",
+    "level": "info",
+    "event": "CHECK",
+    "message": "No posts are due.",
+    "postId": null,
+    "timezone": "UTC"
+  },
+  {
+    "time": "2026-12-06T08:05:19.387Z",
     "level": "info",
     "event": "CHECK",
     "message": "No posts are due.",
