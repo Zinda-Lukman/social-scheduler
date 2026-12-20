@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-10-23T05:21:17.203Z",
-    "level": "info",
-    "event": "DELETED",
-    "message": "Deleted posted post 2b59ba8a-1b3a-4c46-8cd8-6720fac50012 after 24 hours and associated media file deleted.",
-    "postId": "2b59ba8a-1b3a-4c46-8cd8-6720fac50012",
-    "timezone": "Africa/Nairobi"
-  },
-  {
     "time": "2026-10-23T05:21:17.642Z",
     "level": "info",
     "event": "LOGIN",
@@ -3993,6 +3985,14 @@
   },
   {
     "time": "2026-12-20T10:43:34.387Z",
+    "level": "info",
+    "event": "CHECK",
+    "message": "No posts are due.",
+    "postId": null,
+    "timezone": "UTC"
+  },
+  {
+    "time": "2026-12-20T15:52:38.155Z",
     "level": "info",
     "event": "CHECK",
     "message": "No posts are due.",
