@@ -2,14 +2,6 @@
   {
     "time": "2026-10-23T10:17:51.225Z",
     "level": "info",
-    "event": "LOGIN",
-    "message": "Logged into Bluesky.",
-    "postId": null,
-    "timezone": "UTC"
-  },
-  {
-    "time": "2026-10-23T10:17:51.225Z",
-    "level": "info",
     "event": "PUBLISH_START",
     "message": "Publishing post 86e9e1a4-a162-4243-81ef-141e8fea6980.",
     "postId": "86e9e1a4-a162-4243-81ef-141e8fea6980",
@@ -3993,6 +3985,14 @@
   },
   {
     "time": "2026-12-21T23:50:47.321Z",
+    "level": "info",
+    "event": "CHECK",
+    "message": "No posts are due.",
+    "postId": null,
+    "timezone": "UTC"
+  },
+  {
+    "time": "2026-12-22T04:46:25.463Z",
     "level": "info",
     "event": "CHECK",
     "message": "No posts are due.",
