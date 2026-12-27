@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-10-24T09:45:23.585Z",
-    "level": "info",
-    "event": "PUBLISHED",
-    "message": "Post fe2803cc-baa8-49c7-bfeb-2521606e2736 published successfully.",
-    "postId": "fe2803cc-baa8-49c7-bfeb-2521606e2736",
-    "timezone": "Africa/Nairobi"
-  },
-  {
     "time": "2026-10-24T13:38:53.811Z",
     "level": "info",
     "event": "DELETED",
@@ -3993,6 +3985,14 @@
   },
   {
     "time": "2026-12-26T22:45:35.306Z",
+    "level": "info",
+    "event": "CHECK",
+    "message": "No posts are due.",
+    "postId": null,
+    "timezone": "UTC"
+  },
+  {
+    "time": "2026-12-27T01:59:21.780Z",
     "level": "info",
     "event": "CHECK",
     "message": "No posts are due.",
